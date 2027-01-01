@@ -1,12 +1,13 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:06b6d4&height=200&section=header&text=Nikhil%20Solomon&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%C2%B7%20Zoho%20%C2%B7%20Chennai%2C%20India&descAlignY=60&descSize=20" width="100%" alt="Nikhil Solomon" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:06b6d4&height=200&section=header&text=Nikhil%20Solomon&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%C2%B7%20Zoho%20%C2%B7%20Coimbatore%2C%20India&descAlignY=60&descSize=20" width="100%" alt="Nikhil Solomon" />
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=06B6D4&center=true&vCenter=true&width=600&lines=macOS+developer+(AppKit%2C+SwiftUI%2C+XCTest);Search+%26+indexing+with+Lucene+and+Tika;Performance+profiling+%26+optimization;Automation%2C+testing+%26+debugging;Code%2C+Create%2C+Innovate!" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=06B6D4&center=true&vCenter=true&width=600&lines=Software+engineer+%40+Zoho;macOS+%26+iOS+apps+with+SwiftUI+and+AppKit;Search+%26+indexing+with+Lucene+and+Tika;Performance+profiling+%26+optimization;Automation%2C+testing+%26+debugging;Code%2C+Create%2C+Innovate!" alt="Typing SVG" /></a>
 
 <br/>
 
 <a href="https://nikhilsolomon.com"><img src="https://img.shields.io/badge/Portfolio-nikhilsolomon.com-0f172a?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+<a href="https://nikhilsolomon.com/resume/"><img src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-View-1e3a8a?style=for-the-badge&logo=googledocs&logoColor=white" alt="Résumé" /></a>
 <a href="mailto:hello@nikhilsolomon.com"><img src="https://img.shields.io/badge/Email-hello%40nikhilsolomon.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="https://discord.gg/zb7nMZc5"><img src="https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
 <a href="https://ieeexplore.ieee.org/document/10142749"><img src="https://img.shields.io/badge/IEEE-Published%20Paper-00629B?style=for-the-badge&logo=ieee&logoColor=white" alt="IEEE paper" /></a>
@@ -26,9 +27,9 @@
 ```swift
 struct NikhilSolomon: Developer {
     let title     = "Software Engineer @ Zoho"
-    let location  = "Chennai, India 🇮🇳"
+    let location  = "Coimbatore, India 🇮🇳"
     let since     = 2023
-    let focus     = ["macOS apps", "search & indexing", "performance", "test automation"]
+    let focus     = ["macOS & iOS apps", "search & indexing", "performance", "test automation"]
     let languages = ["Swift", "Java", "Python", "JavaScript", "Lua"]
     let motto     = "Code, Create, Innovate!"
     var openTo: Status { .interestingProblems }
@@ -40,7 +41,8 @@ struct NikhilSolomon: Developer {
 - ⚡ Making things fast: CPU, memory and execution-time **profiling** with Xcode Instruments, then fixing the real hotspot.
 - 🧪 **UI test automation** with XCTest plus pixel-level image comparison for visual regression checks.
 - 🎓 B.Tech Computer Science, Karunya University · co-author of an [IEEE paper](https://ieeexplore.ieee.org/document/10142749) on early diabetes prediction with ensemble learning.
-- 🎮 Side quests: FiveM/ESX Lua scripting, macOS menu bar utilities, computer vision with OpenCV.
+- 🎮 Side quests, after hours: Mac menu bar apps, a route planner web app, a Windows monitor remote, FiveM/ESX Lua scripts, computer vision with OpenCV.
+- 🌐 Case studies and working demos of the apps at [nikhilsolomon.com](https://nikhilsolomon.com), plus a [résumé](https://nikhilsolomon.com/resume/).
 
 <br/>
 
@@ -101,16 +103,47 @@ struct NikhilSolomon: Developer {
 
 ## 🚀 Featured projects
 
+Side projects, built after hours and grouped by kind. The Mac apps have working web demos at [nikhilsolomon.com](https://nikhilsolomon.com).
+
 <div align="center">
+
+<table>
+<tr>
+<td width="33%" align="center"><a href="https://github.com/nikhilSolomon/SimBar"><img src="https://raw.githubusercontent.com/nikhilSolomon/SimBar/main/docs/screenshots/cover.png" alt="SimBar's Actions panel, its log console, and the Run tab debugging one build on two more simulators" /></a><br/><sub><b>SimBar</b> · Mac app</sub></td>
+<td width="33%" align="center"><a href="https://github.com/nikhilSolomon/RoutePlanner"><img src="https://raw.githubusercontent.com/nikhilSolomon/RoutePlanner/main/docs/screenshots/cover.png" alt="Route Planner in a browser and on a phone, comparing five ways to travel with parking near the destination" /></a><br/><sub><b>Route Planner</b> · web app</sub></td>
+<td width="33%" align="center"><a href="https://github.com/nikhilSolomon/MonitorControl"><img src="https://raw.githubusercontent.com/nikhilSolomon/MonitorControl/main/docs/screenshots/cover.png" alt="Monitor Control on a desktop browser and on a phone" /></a><br/><sub><b>Monitor Control</b> · Windows app</sub></td>
+</tr>
+</table>
+
+**Mac apps** · Swift
+
+<a href="https://github.com/nikhilSolomon/SimBar"><img src="https://github-readme-stats.vercel.app/api/pin/?username=nikhilSolomon&repo=SimBar&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=06b6d4&icon_color=06b6d4" alt="SimBar" /></a>
+<a href="https://github.com/nikhilSolomon/BrightBar"><img src="https://github-readme-stats.vercel.app/api/pin/?username=nikhilSolomon&repo=BrightBar&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=06b6d4&icon_color=06b6d4" alt="BrightBar" /></a>
 
 <a href="https://github.com/nikhilSolomon/MixBar"><img src="https://github-readme-stats.vercel.app/api/pin/?username=nikhilSolomon&repo=MixBar&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=06b6d4&icon_color=06b6d4" alt="MixBar" /></a>
 <a href="https://github.com/nikhilSolomon/Nudge"><img src="https://github-readme-stats.vercel.app/api/pin/?username=nikhilSolomon&repo=Nudge&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=06b6d4&icon_color=06b6d4" alt="Nudge" /></a>
 
-<a href="https://github.com/nikhilSolomon/nk_bodyguard"><img src="https://github-readme-stats.vercel.app/api/pin/?username=nikhilSolomon&repo=nk_bodyguard&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=06b6d4&icon_color=06b6d4" alt="nk_bodyguard" /></a>
+<sub>Nudge also has a native Android app (Kotlin, Jetpack Compose) that syncs with the Mac one.</sub>
+
+**Web apps**
+
+<a href="https://github.com/nikhilSolomon/RoutePlanner"><img src="https://github-readme-stats.vercel.app/api/pin/?username=nikhilSolomon&repo=RoutePlanner&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=06b6d4&icon_color=06b6d4" alt="RoutePlanner" /></a>
 <a href="https://github.com/nikhilSolomon/Portfolio"><img src="https://github-readme-stats.vercel.app/api/pin/?username=nikhilSolomon&repo=Portfolio&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=06b6d4&icon_color=06b6d4" alt="Portfolio" /></a>
 
-<a href="https://github.com/nikhilSolomon/CleanArchitecture"><img src="https://github-readme-stats.vercel.app/api/pin/?username=nikhilSolomon&repo=CleanArchitecture&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=06b6d4&icon_color=06b6d4" alt="CleanArchitecture" /></a>
-<a href="https://github.com/nikhilSolomon/DominantColorPicker"><img src="https://github-readme-stats.vercel.app/api/pin/?username=nikhilSolomon&repo=DominantColorPicker&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=06b6d4&icon_color=06b6d4" alt="DominantColorPicker" /></a>
+<sub>Route Planner is live at <a href="https://nikhilsolomon.com/routes/">nikhilsolomon.com/routes</a> (<a href="https://nikhilsolomon.com/routes/?demo">try it with sample data</a>) · Portfolio is the source of <a href="https://nikhilsolomon.com">nikhilsolomon.com</a></sub>
+
+**Windows app** · Python
+
+<a href="https://github.com/nikhilSolomon/MonitorControl"><img src="https://github-readme-stats.vercel.app/api/pin/?username=nikhilSolomon&repo=MonitorControl&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=06b6d4&icon_color=06b6d4" alt="MonitorControl" /></a>
+
+<sub><a href="https://github.com/nikhilSolomon/MonitorControl/releases/latest">Download the installer</a> for 64-bit Windows 10 and 11</sub>
+
+**Game scripting** · FiveM, ESX, Lua
+
+<a href="https://github.com/nikhilSolomon/nk_bodyguard"><img src="https://github-readme-stats.vercel.app/api/pin/?username=nikhilSolomon&repo=nk_bodyguard&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=06b6d4&icon_color=06b6d4" alt="nk_bodyguard" /></a>
+<a href="https://github.com/nikhilSolomon/nk_auction"><img src="https://github-readme-stats.vercel.app/api/pin/?username=nikhilSolomon&repo=nk_auction&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=06b6d4&icon_color=06b6d4" alt="nk_auction" /></a>
+
+<sub>Screenshots and details on the <a href="https://nikhilsolomon.com/fivem/">FiveM page</a> · earlier: <a href="https://github.com/nikhilSolomon/Discord-webook-for-esx">Discord-webook-for-esx</a>, custom Discord webhooks</sub>
 
 </div>
 
